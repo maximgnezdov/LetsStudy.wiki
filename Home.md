@@ -1,0 +1,5 @@
+1. Skład grupy: Maksym Hniezdov, Daria Hyrenko, Yevhen Hukalo.
+2. Temat projektu: Sieć społeczna do nauki.
+3. Rodzaj aplikacji: desktopowa/mobilna.
+4. Język programowania: Dart.
+5. Krótki opis funkcjonalności: Aplikacja LetsStudy pozwala znaleść i spotykać się do wspólnej nauki. Każda osoba po rejestracji w aplikacji będzie dodana do bazy danych i będzie miała stworzony profil ze zdjęciem, imię , nazwisko, wiek, zainteresowania(nauka,przemiot,...), miastem i td... . Po pierwszym wejściu do głównego menu aplikacji użytkownik wybiera w jakim celu używa : nauczyciel, wspólną nauka nad wybranym tematem, szukam nauczyciela. Menu główne daje możliwość do wyboru osoby z którą chcesz spotkać się, za pomocą jednego przycisku będzie wysłana wiadomość do osoby która ci interesują. Po zatwierdzeniu w menu messenger'a pojawia się okienko dialogowe, w tem sposób można komunikować z inna osobą i zaplanować datę/czas/godzinę i miejsce w którym chcecie spotkać się. W ustawieniach aplikacji można modyfikować profil, zgłosić problem(bug) albo w menu "SUPPORT" napisać do naszego zespołu w razie jakichkolwiek watpliwości.    
